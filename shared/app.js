@@ -71,8 +71,8 @@
         ${masthead()}
         <header class="hero">
           <div class="date-pill">DEC 15 – DEC 20, 2026 · ROUND 3</div>
-          <h1>LIGHT UP YOUR ROOM<span class="gold-line">WIN COINS &amp; PRIZES</span></h1>
-          <p class="hero-sub">Hold your own room event &amp; win big — now with <b>7 winning rooms</b>!</p>
+          <h1>LIGHT UP YOUR ROOM<span class="gold-line">+$20 EXTRA PRIZE POOL</span></h1>
+          <p class="hero-sub">Winners expanded from <b>5 to 7 rooms</b> — more ways to win!</p>
         </header>
 
         <div class="hero-visual">
@@ -89,20 +89,20 @@
             <div class="r3-adv-lbl">REVIEW</div>
           </div>
           <div class="r3-adv-card">
-            <div class="r3-adv-val">7 ROOMS</div>
-            <div class="r3-adv-lbl">WINNERS</div>
+            <div class="r3-adv-val">5 → 7</div>
+            <div class="r3-adv-lbl">WINNING ROOMS</div>
           </div>
         </div>
 
         <div class="r3-new-banner">
-          ★ NEW IN ROUND 3: <b>2 Most Improved Rooms</b> win <b>100K Coins ($10)</b> each — big growth wins even outside Top 5!
+          ★ <b>EXTRA $20 ADDED IN ROUND 3!</b> Winners expanded from <b>5 to 7 rooms</b> (Top 5 + 2 Most Improved Rooms)!
         </div>
 
         ${swipeRightBtn('SWIPE RIGHT · HOW TO JOIN', 1)}
       </div>
     </section>`;
 
-  /* -------- SLIDE 2: HOW TO JOIN (NO REGISTRATION THRESHOLD SHOWN) -------- */
+  /* -------- SLIDE 2: HOW TO JOIN -------- */
   const slide2 = `
     <section class="slide" data-slide="1">
       <div class="poster">
@@ -152,7 +152,7 @@
             </div>
             <div class="tip-row">
               <span class="tip-ico">↑</span>
-              <div><b>Beat Your Round 2 Score:</b> Even outside Top 5, top 2 biggest score jumps still win <b>100K Coins ($10)</b>!</div>
+              <div><b>Beat Your Round 2 Score:</b> Even outside Top 5, big score growth can win the <b>Most Improved Award</b>!</div>
             </div>
           </div>
         </section>
@@ -217,19 +217,19 @@
         </button>
 
         <a class="cta-primary" href="${regHref}">CLICK HERE TO SIGN IN →</a>
-        ${swipeRightBtn('SWIPE RIGHT · 7 WINNING ROOMS', 3)}
+        ${swipeRightBtn('SWIPE RIGHT · TOP 5 REWARDS', 3)}
       </div>
     </section>`;
 
-  /* -------- SLIDE 4: TOP 5 ROOM REWARDS + 2 MOST IMPROVED ROOMS -------- */
+  /* -------- SLIDE 4: TOP 5 ROOM REWARDS -------- */
   const slide4 = `
     <section class="slide" data-slide="3">
       <div class="poster">
         ${masthead()}
         <header class="hero">
           <div class="date-pill">DEC 15 – DEC 20, 2026 · ${cfg.label}</div>
-          <h1>7 WINNING <span class="gold-line" style="display:inline">ROOM REWARDS</span></h1>
-          <p class="hero-sub">Top 5 Rooms + 2 Most Improved Rooms win Coins &amp; items!</p>
+          <h1>TOP 5 <span class="gold-line" style="display:inline">ROOM REWARDS</span></h1>
+          <p class="hero-sub">Rank in the Top 5 rooms, win Coins &amp; exclusive items!</p>
         </header>
 
         <div class="min-score-banner">
@@ -307,30 +307,71 @@
           </article>
         </section>
 
-        <!-- NEW: MOST IMPROVED AWARD (2 ROOMS) -->
-        <section class="mi-card">
-          <div class="mi-ribbon">★ NEW AWARD · 2 WINNERS PER REGION</div>
-          <div class="mi-head">
-            <img src="${A}coins-3d.png" alt="100K Coins">
-            <div>
-              <div class="mi-title">MOST IMPROVED AWARD</div>
-              <div class="mi-prize">2 × 100K COINS ($10) EACH</div>
-              <div class="mi-sub">Sent directly to the Room Owner</div>
-            </div>
-          </div>
-          <div class="mi-pitch">Missed Top 5? Beat your Round 2 score — the 2 rooms with the biggest jump still win $10 each!</div>
-          <ul class="mi-rules">
-            <li><b>Returning Rooms Only:</b> Must join both Round 2 and Round 3.</li>
-            <li><b>Score Growth:</b> At least <b>10 pts</b> in Round 2, at least <b>10 pts</b> in Round 3, and your Round 3 score is higher than Round 2.</li>
-            <li><b>How Winners Are Picked:</b> Top 2 rooms with the biggest jump (<b>Round 3 Score − Round 2 Score</b>).</li>
-            <li><b>No Double Prizes:</b> Top 5 rooms cannot win this award too. If fewer than 2 rooms meet the rules, extra spots stay open.</li>
-          </ul>
-        </section>
-
         <div class="note-footer">
-          All coin rewards go directly to the room owner (10,000 Coins = $1).<br>
-          <b>Rooms need at least 10 total points in Round 3 to win rewards.</b>
+          Coin rewards go directly to the room owner (10,000 Coins = $1).<br>
+          <b>Swipe right for the NEW Most Improved Award (+$20 extra)!</b>
         </div>
+
+        <a class="cta-primary" href="${regHref}">CLICK HERE TO SIGN IN →</a>
+        ${swipeRightBtn('SWIPE RIGHT · MOST IMPROVED AWARD', 4)}
+      </div>
+    </section>`;
+
+  /* -------- SLIDE 5: DEDICATED MOST IMPROVED AWARD PAGE -------- */
+  const slide5 = `
+    <section class="slide" data-slide="4">
+      <div class="poster">
+        ${masthead()}
+        <header class="hero">
+          <div class="date-pill">NEW IN ROUND 3 · EXTRA $20 PRIZE POOL</div>
+          <h1>MOST IMPROVED <span class="cyan-line" style="display:inline">AWARD</span></h1>
+          <p class="hero-sub">Missed Top 5? Make the biggest score jump and still win!</p>
+        </header>
+
+        <div class="mi-hero-prize">
+          <img src="${A}coins-3d.png" alt="100K Coins">
+          <div>
+            <div class="mi-hero-prize-amt">100K COINS ($10)</div>
+            <div class="mi-hero-prize-sub">2 winning rooms per region · Sent directly to the Room Owner</div>
+          </div>
+        </div>
+
+        <section class="mi-rule-cards">
+          <article class="mi-rule-item">
+            <div class="mi-letter">A</div>
+            <div>
+              <div class="mi-rule-title">Join 2 Rounds in a Row</div>
+              <div class="mi-rule-desc">You must join both <b>Round 2 and Round 3</b>.</div>
+            </div>
+          </article>
+
+          <article class="mi-rule-item">
+            <div class="mi-letter">B</div>
+            <div>
+              <div class="mi-rule-title">Score Rule</div>
+              <div class="mi-rule-desc">Your total score must be <b>10 points or more</b> in both Round 2 and Round 3, and higher in Round 3.</div>
+            </div>
+          </article>
+
+          <article class="mi-rule-item">
+            <div class="mi-letter">C</div>
+            <div>
+              <div class="mi-rule-title">How to Win</div>
+              <div class="mi-rule-desc">Ranked by <b>Round 3 Score − Round 2 Score</b>. The rooms with the biggest jump win!</div>
+              <div class="mi-tie-note">
+                <b>If Tied:</b> 1st compare Round 3 Total Score → still tied? Compare Round 3 User Points → still tied? Compare Round 3 Lucky Gift Coins.
+              </div>
+            </div>
+          </article>
+
+          <article class="mi-rule-item">
+            <div class="mi-letter">D</div>
+            <div>
+              <div class="mi-rule-title">No Double Prizes</div>
+              <div class="mi-rule-desc">Most Improved winners cannot overlap with <b>Top 5 winning rooms</b>. If fewer than 2 rooms meet the rules, extra spots stay open.</div>
+            </div>
+          </article>
+        </section>
 
         <a class="cta-primary" href="${regHref}">CLICK HERE TO SIGN IN →</a>
 
@@ -346,12 +387,13 @@
     </section>`;
 
   app.innerHTML = `
-    <div class="carousel" id="carousel">${slide1}${slide2}${slide3}${slide4}</div>
+    <div class="carousel" id="carousel">${slide1}${slide2}${slide3}${slide4}${slide5}</div>
     <nav class="pager" aria-label="Slide Navigation">
       <button type="button" class="active" data-go="0" aria-label="Round 3 Cover"></button>
       <button type="button" data-go="1" aria-label="How to Join"></button>
       <button type="button" data-go="2" aria-label="Scoring Rules"></button>
-      <button type="button" data-go="3" aria-label="7 Winning Rooms"></button>
+      <button type="button" data-go="3" aria-label="Top 5 Rewards"></button>
+      <button type="button" data-go="4" aria-label="Most Improved Award"></button>
     </nav>
     <div class="modal-backdrop" id="exampleModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
       <div class="modal-box">

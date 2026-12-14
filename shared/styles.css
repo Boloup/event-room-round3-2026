@@ -1100,3 +1100,89 @@ body { display: flex; justify-content: center; }
   object-fit: cover;
   object-position: center 38%;
 }
+
+/* Slide 5: Dedicated Most Improved Award Page */
+.slide:nth-child(5) .poster {
+  justify-content: space-between;
+}
+.mi-hero-prize {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 15px;
+  border-radius: 18px;
+  background: linear-gradient(135deg, rgba(255, 208, 74, 0.2), rgba(10, 46, 76, 0.94));
+  border: 1.5px solid rgba(255, 208, 74, 0.72);
+  box-shadow: 0 12px 28px rgba(0, 8, 22, 0.52);
+}
+.mi-hero-prize img {
+  width: 62px;
+  height: 58px;
+  object-fit: contain;
+  flex-shrink: 0;
+  filter: drop-shadow(0 5px 10px rgba(0, 0, 0, 0.55));
+}
+.mi-hero-prize-amt {
+  font-family: 'Avenir Next Condensed', 'Avenir Next', 'Montserrat', sans-serif;
+  font-size: 26px;
+  font-weight: 900;
+  font-style: italic;
+  color: #ffe284;
+  line-height: 1.05;
+}
+.mi-hero-prize-sub {
+  margin-top: 3px;
+  font-size: 12px;
+  font-weight: 700;
+  color: #dcf4ff;
+  line-height: 1.35;
+}
+.mi-rule-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.mi-rule-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: 14px;
+  background: linear-gradient(150deg, rgba(10, 40, 74, 0.92), rgba(5, 20, 42, 0.96));
+  border: 1px solid rgba(20, 241, 201, 0.34);
+}
+.mi-letter {
+  width: 26px;
+  height: 26px;
+  border-radius: 8px;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(135deg, #14f1c9, #22d3ee);
+  color: #031528;
+  font-size: 13px;
+  font-weight: 900;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+.mi-rule-title {
+  font-size: 13px;
+  font-weight: 850;
+  color: #ffffff;
+  margin-bottom: 2px;
+}
+.mi-rule-desc {
+  font-size: 11.6px;
+  line-height: 1.42;
+  color: #cfe7f8;
+}
+.mi-rule-desc b { color: #ffe284; }
+.mi-tie-note {
+  margin-top: 4px;
+  padding: 6px 8px;
+  border-radius: 8px;
+  background: rgba(255, 208, 74, 0.11);
+  border: 1px solid rgba(255, 208, 74, 0.35);
+  font-size: 11px;
+  color: #ffedb0;
+  line-height: 1.38;
+}
