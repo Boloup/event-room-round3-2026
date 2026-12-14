@@ -79,6 +79,18 @@
           <img src="${A}r2-hero.jpg" alt="Event Room Round 3">
         </div>
 
+        <div class="r3-boom-bar">
+          <div class="r3-boom-cell">
+            <b>+$20 EXTRA</b>
+            <span>ADDED TO PRIZES</span>
+          </div>
+          <div class="r3-boom-div" aria-hidden="true"></div>
+          <div class="r3-boom-cell">
+            <b>5 → 7 ROOMS</b>
+            <span>MORE WINNERS!</span>
+          </div>
+        </div>
+
         <div class="r3-adv-grid">
           <div class="r3-adv-card gold">
             <div class="r3-adv-val">MAX $${maxUsd}</div>
@@ -89,13 +101,9 @@
             <div class="r3-adv-lbl">REVIEW</div>
           </div>
           <div class="r3-adv-card">
-            <div class="r3-adv-val">5 → 7</div>
-            <div class="r3-adv-lbl">WINNING ROOMS</div>
+            <div class="r3-adv-val">7 ROOMS</div>
+            <div class="r3-adv-lbl">WINNERS</div>
           </div>
-        </div>
-
-        <div class="r3-new-banner">
-          ★ <b>EXTRA $20 ADDED IN ROUND 3!</b> Winners expanded from <b>5 to 7 rooms</b> (Top 5 + 2 Most Improved Rooms)!
         </div>
 
         ${swipeRightBtn('SWIPE RIGHT · HOW TO JOIN', 1)}
@@ -340,7 +348,7 @@
           <article class="mi-rule-item">
             <div class="mi-letter">A</div>
             <div>
-              <div class="mi-rule-title">Join 2 Rounds in a Row</div>
+              <div class="mi-rule-title">Join 2 Rounds Continuously</div>
               <div class="mi-rule-desc">You must join both <b>Round 2 and Round 3</b>.</div>
             </div>
           </article>
@@ -372,6 +380,11 @@
             </div>
           </article>
         </section>
+
+        <button class="modal-trigger" type="button" id="openMiModalBtn">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="#8bfce8" stroke-width="2.2"/><path d="M12 10v6M12 7h.01" stroke="#8bfce8" stroke-width="2.4" stroke-linecap="round"/></svg>
+          <span>VIEW EXAMPLE</span>
+        </button>
 
         <a class="cta-primary" href="${regHref}">CLICK HERE TO SIGN IN →</a>
 
@@ -418,6 +431,32 @@
           </div>
         </div>
         <button class="modal-ok" type="button" id="closeModalOk">GOT IT</button>
+      </div>
+    </div>
+    <div class="modal-backdrop" id="miExampleModal" role="dialog" aria-modal="true" aria-labelledby="miModalTitle">
+      <div class="modal-box">
+        <div class="modal-head">
+          <div class="modal-title" id="miModalTitle">MOST IMPROVED EXAMPLE</div>
+          <button class="modal-x" type="button" id="closeMiModalX" aria-label="Close">✕</button>
+        </div>
+        <div class="modal-section">
+          <div class="modal-sec-lbl">★ EXAMPLE (WHO WINS $10?)</div>
+          <div class="modal-sec-txt">
+            • <b>Room A:</b> Round 2 = 15 pts → Round 3 = 45 pts (<b>+30 pts jump</b>, Rank #6)<br>
+            • <b>Room B:</b> Round 2 = 20 pts → Round 3 = 38 pts (<b>+18 pts jump</b>, Rank #7)<br>
+            • <b>Room C:</b> Round 2 = 30 pts → Round 3 = 90 pts (+60 pts, but <b>Rank #2 in Top 5</b> → already won Top 5 prize)<br>
+            • <b>Winners:</b> <b>Room A</b> and <b>Room B</b> each win <b>100K Coins ($10)</b>!
+          </div>
+        </div>
+        <div class="modal-section gold">
+          <div class="modal-sec-lbl">⚖ IF TWO ROOMS HAVE THE SAME JUMP</div>
+          <div class="modal-sec-txt">
+            <b>1.</b> Higher <b>Round 3 Total Score</b> wins.<br>
+            <b>2.</b> Still tied? Higher <b>Round 3 User Points</b> wins.<br>
+            <b>3.</b> Still tied? More <b>Round 3 Lucky Gift Coins</b> wins.
+          </div>
+        </div>
+        <button class="modal-ok" type="button" id="closeMiModalOk">GOT IT</button>
       </div>
     </div>`;
 
@@ -471,7 +510,21 @@
   closeX.addEventListener('click', closeModal);
   closeOk.addEventListener('click', closeModal);
   modal.addEventListener('click', e => { if (e.target === modal) closeModal(); });
-  window.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+
+  const miModal = document.getElementById('miExampleModal');
+  const openMiBtn = document.getElementById('openMiModalBtn');
+  const closeMiX = document.getElementById('closeMiModalX');
+  const closeMiOk = document.getElementById('closeMiModalOk');
+  const openMiModal = () => miModal.classList.add('open');
+  const closeMiModal = () => miModal.classList.remove('open');
+  openMiBtn.addEventListener('click', openMiModal);
+  closeMiX.addEventListener('click', closeMiModal);
+  closeMiOk.addEventListener('click', closeMiModal);
+  miModal.addEventListener('click', e => { if (e.target === miModal) closeMiModal(); });
+
+  window.addEventListener('keydown', e => {
+    if (e.key === 'Escape') { closeModal(); closeMiModal(); }
+  });
 
   let raf = 0;
   carousel.addEventListener('scroll', () => {
