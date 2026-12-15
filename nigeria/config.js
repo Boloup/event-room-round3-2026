@@ -3,5 +3,5 @@ window.PAGE_CONFIG = {
   label: 'NIGERIA',
   shortLabel: 'NIGERIA',
   coins: [200, 100, 80, 50, 50],
-  registerUrl: '#register-round3-nigeria'
+  registerUrl: 'https://boloup-room-event-signup-phase-3.lling7179.chatgpt.site/nigeria'
 };

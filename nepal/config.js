@@ -3,5 +3,5 @@ window.PAGE_CONFIG = {
   label: 'NEPAL',
   shortLabel: 'NEPAL',
   coins: [300, 200, 100, 50, 50],
-  registerUrl: '#register-round3-nepal'
+  registerUrl: 'https://boloup-room-event-signup-phase-3.lling7179.chatgpt.site/nepal'
 };
