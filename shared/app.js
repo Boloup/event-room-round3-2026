@@ -106,6 +106,13 @@
           </div>
         </div>
 
+        <div class="fair-play-box">
+          <div class="fp-head">⚠ FAIR PLAY NOTICE · PERMANENT BAN</div>
+          <div>Prizes will be cancelled &amp; rooms <b>permanently banned</b> from future rounds if you:</div>
+          <div class="fp-list"><b>1.</b> Use fake accounts as users &nbsp;<b>2.</b> Only send gifts with no real event &nbsp;<b>3.</b> Hold an event that does not match your sign-up.</div>
+          <div class="fp-bot">Official bot monitoring runs all week — please hold your event honestly!</div>
+        </div>
+
         ${swipeRightBtn('SWIPE RIGHT · HOW TO JOIN', 1)}
       </div>
     </section>`;
